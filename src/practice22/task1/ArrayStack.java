@@ -1,4 +1,4 @@
-package practice22;
+package practice22.task1;
 
 public class ArrayStack {
     private double[] values;

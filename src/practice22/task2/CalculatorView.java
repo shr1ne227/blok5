@@ -1,4 +1,4 @@
-package practice22;
+package practice22.task2;
 
 import java.awt.BorderLayout;
 import java.awt.GridLayout;

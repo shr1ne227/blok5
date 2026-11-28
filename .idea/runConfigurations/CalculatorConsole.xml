@@ -1,6 +1,6 @@
 <component name="ProjectRunConfigurationManager">
-  <configuration default="false" name="П22 Калькулятор (консоль)" type="Application" factoryName="Application" folderName="Практика 22">
-    <option name="MAIN_CLASS_NAME" value="practice22.CalculatorConsole" />
+  <configuration default="false" name="П22 З1 Калькулятор (консоль)" type="Application" factoryName="Application" folderName="Практика 22">
+    <option name="MAIN_CLASS_NAME" value="practice22.task1.CalculatorConsole" />
     <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
     <module name="blok5" />
     <method v="2"><option name="Make" enabled="true" /></method>

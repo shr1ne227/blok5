@@ -1,4 +1,6 @@
-package practice23;
+package practice23.task1;
+
+import practice23.AbstractQueue;
 
 public class ArrayQueue extends AbstractQueue {
     private Object[] elements = new Object[5];

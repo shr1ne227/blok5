@@ -1,4 +1,6 @@
-package practice22;
+package practice22.task2;
+
+import practice22.task1.RpnCalculator;
 
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;

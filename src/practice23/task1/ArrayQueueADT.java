@@ -1,4 +1,4 @@
-package practice23;
+package practice23.task1;
 
 public class ArrayQueueADT {
     private Object[] elements = new Object[5];

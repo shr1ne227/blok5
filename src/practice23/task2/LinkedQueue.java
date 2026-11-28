@@ -1,4 +1,6 @@
-package practice23;
+package practice23.task2;
+
+import practice23.AbstractQueue;
 
 public class LinkedQueue extends AbstractQueue {
     private Node head;

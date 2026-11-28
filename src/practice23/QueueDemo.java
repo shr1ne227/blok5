@@ -1,5 +1,10 @@
 package practice23;
 
+import practice23.task1.ArrayQueue;
+import practice23.task1.ArrayQueueADT;
+import practice23.task1.ArrayQueueModule;
+import practice23.task2.LinkedQueue;
+
 public class QueueDemo {
     public static void main(String[] args) {
         ArrayQueueModule.clear();

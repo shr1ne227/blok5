@@ -1,4 +1,4 @@
-package practice23;
+package practice23.task1;
 
 public class ArrayQueueModule {
     private static Object[] elements = new Object[5];
