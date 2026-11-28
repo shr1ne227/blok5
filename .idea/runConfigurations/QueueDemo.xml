@@ -1,0 +1,8 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="П23 Очереди" type="Application" factoryName="Application" folderName="Практика 23">
+    <option name="MAIN_CLASS_NAME" value="practice23.QueueDemo" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <module name="blok5" />
+    <method v="2"><option name="Make" enabled="true" /></method>
+  </configuration>
+</component>

@@ -1,0 +1,8 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="П24 З1 Комплексные числа" type="Application" factoryName="Application" folderName="Практика 24">
+    <option name="MAIN_CLASS_NAME" value="practice24.task1.ComplexFactoryTest" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <module name="blok5" />
+    <method v="2"><option name="Make" enabled="true" /></method>
+  </configuration>
+</component>
