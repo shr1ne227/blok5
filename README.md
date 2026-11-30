@@ -8,7 +8,7 @@
 
 | Работа | Что реализовано | Точка входа |
 | --- | --- | --- |
-| [Практика 22](src/practice22) | [Задание 1](src/practice22/task1) — RPN-калькулятор на стеке и проверки. [Задание 2](src/practice22/task2) — окно Swing по MVC. | [CalculatorConsole.java](src/practice22/task1/CalculatorConsole.java), [CalculatorApp.java](src/practice22/task2/CalculatorApp.java) |
+| [Практика 22](src/practice22) | [Задание 1](src/practice22/task1) — консольный RPN-калькулятор на стеке и проверки. | [CalculatorConsole.java](src/practice22/task1/CalculatorConsole.java), [CalculatorTest.java](src/practice22/task1/CalculatorTest.java) |
 | [Практика 23](src/practice23) | [Задание 1](src/practice23/task1) — циклические очереди на массиве. [Задание 2](src/practice23/task2) — очередь на связанном списке. | [QueueDemo.java](src/practice23/QueueDemo.java), [QueueTest.java](src/practice23/QueueTest.java) |
 | [Практика 24](src/practice24) | Фабрики комплексных чисел и стульев, каркас редактора с созданием, открытием и сохранением текстового документа. | [ComplexFactoryTest.java](src/practice24/task1/ComplexFactoryTest.java), [ChairFactoryTest.java](src/practice24/task2/ChairFactoryTest.java), [EditorApp.java](src/practice24/task3/EditorApp.java) |
 
@@ -30,7 +30,7 @@ javac -encoding UTF-8 -d out src/practice23/*.java src/practice*/task*/*.java
 Запустите нужный класс, например калькулятор или редактор.
 
 ```sh
-java -cp out practice22.task2.CalculatorApp
+java -cp out practice22.task1.CalculatorConsole
 java -cp out practice24.task3.EditorApp
 ```
 

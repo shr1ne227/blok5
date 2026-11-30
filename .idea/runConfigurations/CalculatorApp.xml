@@ -1,8 +1,0 @@
-<component name="ProjectRunConfigurationManager">
-  <configuration default="false" name="П22 З2 Калькулятор (окно)" type="Application" factoryName="Application" folderName="Практика 22">
-    <option name="MAIN_CLASS_NAME" value="practice22.task2.CalculatorApp" />
-    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-    <module name="blok5" />
-    <method v="2"><option name="Make" enabled="true" /></method>
-  </configuration>
-</component>
